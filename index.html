@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Frontend Mentor | FAQ accordion</title>
+
+  <script defer src="script.js"></script>
+
+</head>
+<body>
+  <main>
+    <article class="faqs">
+      <header class="faqs__container">
+        <img src="assets/images/icon-star.svg" alt="" class="faqs__container-img">
+        <h1 class="faqs__container-title"> FAQs </h1>
+      </header>
+
+      <section class="faqs__questions">
+
+        <div class="questions__question">
+          <h2 class="question__title">
+            <button 
+              class="question__title-btn"
+              type="button" 
+              aria-expanded="false" 
+              aria-controls="answer-1" 
+              id="question-1">
+                What is Frontend Mentor, and how will it help me?
+            </button>
+          </h2>
+          <div
+            class="question__answer-desc"
+            id="answer-1" 
+            role="region" 
+            aria-labelledby="question-1">
+            <p>
+              Frontend Mentor offers realistic coding challenges to help developers improve their 
+              frontend coding skills with projects in HTML, CSS, and JavaScript. It's suitable for 
+              all levels and ideal for portfolio building.
+            </p>
+          </div>
+        </div>
+
+        <div class="questions__question">
+          <h2 class="question__title">
+            <button 
+              class="question__title-btn"
+              type="button" 
+              aria-expanded="false" 
+              aria-controls="answer-2" 
+              id="question-2">
+                Is Frontend Mentor free?
+            </button>
+          </h2>
+          <div
+            class="question__answer-desc"
+            id="answer-2" 
+            role="region" 
+            aria-labelledby="question-2">
+            <p>
+            Yes, Frontend Mentor offers both free and premium coding challenges, with the free 
+            option providing access to a range of projects suitable for all skill levels.
+            </p>
+          </div>
+        </div>
+
+        <div class="questions__question">
+          <h2 class="question__title">
+            <button 
+              class="question__title-btn"
+              type="button" 
+              aria-expanded="false" 
+              aria-controls="answer-3" 
+              id="question-3">
+                Can I use Frontend Mentor projects in my portfolio?
+            </button>
+          </h2>
+          <div
+            class="question__answer-desc"
+            id="answer-3" 
+            role="region" 
+            aria-labelledby="question-3">
+            <p>
+              Yes, you can use projects completed on Frontend Mentor in your portfolio. It's an excellent
+              way to showcase your skills to potential employers!
+            </p>
+          </div>
+        </div>
+
+        <div class="questions__question">
+          <h2 class="question__title">
+            <button 
+              class="question__title-btn"
+              type="button" 
+              aria-expanded="false" 
+              aria-controls="answer-4" 
+              id="question-4">
+                How can I get help if I'm stuck on a Frontend Mentor challenge?
+            </button>
+          </h2>
+          <div 
+            class="question__answer-desc"
+            id="answer-4"
+            role="region"
+            aria-labelledby="question-4">
+            <p>
+              The best place to get help is inside Frontend Mentor's Discord community. There's a help 
+              channel where you can ask questions and seek support from other community members.
+            </p>
+          </div>
+        </div>
+
+      </section>
+    </article>
+  </main>
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" class="attribution__link">Frontend Mentor</a>. 
+    Coded by <a href="https://www.frontendmentor.io/profile/IIIRNBY" target="_blank" class="attribution__link">IIIRNBY</a>.
+  </footer>
+</body>
+</html>
