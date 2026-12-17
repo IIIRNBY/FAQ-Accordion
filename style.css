@@ -29,6 +29,8 @@
     --lilac: hsl(228, 45%, 44%);
 
     --600-active: hsl(292, 100%, 45%);
+
+    --separation: 0.0625em solid hsla(360, 0%, 0%, 0.1);
 }
 
 * {
@@ -83,10 +85,6 @@ button { font-family: 'Work Sans', sans-serif; }
     gap: 1.625rem;
 }
 
-.faqs__container:hover .faqs__container-img {
-    transform: rotate(90deg);
-}
-
 .faqs__container-title {
     font-size: clamp(2rem, 7vw, 3.25rem);
 }
@@ -97,6 +95,11 @@ button { font-family: 'Work Sans', sans-serif; }
 
     transition: transform 0.5s ease;
 }
+
+.faqs__container:hover .faqs__container-img {
+    transform: rotate(90deg);
+}
+
 
 .faqs__questions {
     display: flex;
@@ -147,7 +150,7 @@ button { font-family: 'Work Sans', sans-serif; }
 
 .questions__question:not(:last-child) {
     padding-block-end: clamp(1.375rem, 5vw, 1.875rem);
-    border-bottom: 0.0625em solid hsla(360, 0%, 0%, 0.1);
+    border-bottom: var(--separation);
 }
 
 .question__answer-desc {
@@ -234,6 +237,7 @@ button { font-family: 'Work Sans', sans-serif; }
 
 @media (prefers-reduced-motion: reduce) {
     .faqs__container:hover .faqs__container-img { transform: none; }
+    .faqs__container-img { transition: none; }
     .question__title-btn { transition: none; }
     .question__answer-desc { transition: none; }
     .attribution__link { transition: none; }
