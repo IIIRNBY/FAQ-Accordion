@@ -4,20 +4,20 @@ This is a solution to the [FAQ accordion challenge on Frontend Mentor](https://w
 
 ## Overview
 
-### Screenshots
+## Screenshots
 
-## Desktop-design
+### Desktop-design
 
 ![Screenshot](./screenshots/desktop.png)
 
-## Mobile-design
+### Mobile-design
 
 ![Screenshot](./screenshots/mobile.png)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- [Solution URL:](#)
+- [Live Site URL:](https://iiirnby.github.io/FAQ-Accordion/)
 
 ## My process
 
@@ -60,5 +60,5 @@ Author's note (IIIRNBY): In addition to the original design, animated lines (imp
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
+- [Website](https://iiirnby.github.io/FAQ-Accordion/)
 - Frontend Mentor - [@IIIRNBY](https://www.frontendmentor.io/profile/IIIRNBY)
